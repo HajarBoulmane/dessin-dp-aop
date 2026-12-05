@@ -1,0 +1,9 @@
+package net.hajar.aspects;
+
+import java.lang.annotation.*;
+
+@Retention(RetentionPolicy.RUNTIME)
+@Target(ElementType.METHOD)
+public @interface SecuredBy {
+    String[] roles();
+}
